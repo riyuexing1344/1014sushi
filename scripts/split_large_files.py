@@ -81,6 +81,9 @@ TARGETS = [
     Path("97夜雨未竟之约：苏轼与苏辙.mp4"),
     Path("98苏轼生命中的三位女性.mp4"),
     Path("99苏轼的指路明灯：程夫人与王弗.mp4"),
+    Path("13_kouboshipin/苏轼与王弗_插画口播.mp4"),
+    Path("13_kouboshipin/audio/narration.wav"),
+    Path("13_kouboshipin/assets/simkai.ttf"),
     Path("21苏东坡与东坡肉：一块猪肉的千年传奇.mp4"),
 ]
 

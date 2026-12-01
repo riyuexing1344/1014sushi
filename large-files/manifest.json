@@ -13280,6 +13280,232 @@
       ]
     },
     {
+      "target": "13_kouboshipin/苏轼与王弗_插画口播.mp4",
+      "size": 9314146,
+      "sha256": "1b953af887e1dd0bdf34e3be19c2e4aa7e1aca6fd8b56e586843fabaa65f14cd",
+      "parts": [
+        {
+          "path": "large-files/13_kouboshipin/苏轼与王弗_插画口播.mp4.parts/part-000.bin",
+          "size": 900000,
+          "sha256": "4d16c67c135e6ac62c9c8e248c3372f8c4ab6476dca19fb33f3f400972890d9f"
+        },
+        {
+          "path": "large-files/13_kouboshipin/苏轼与王弗_插画口播.mp4.parts/part-001.bin",
+          "size": 900000,
+          "sha256": "dadfba2f737d3297b92e769a10b9c12b1e2af72c93a1cf95b3c1763ef808b17b"
+        },
+        {
+          "path": "large-files/13_kouboshipin/苏轼与王弗_插画口播.mp4.parts/part-002.bin",
+          "size": 900000,
+          "sha256": "181ac2b9fca19be7639c3ad515d89864c05397f4f173644a1f2da6aae18a0ae0"
+        },
+        {
+          "path": "large-files/13_kouboshipin/苏轼与王弗_插画口播.mp4.parts/part-003.bin",
+          "size": 900000,
+          "sha256": "bfa9a1e1b0f5910c16eff0d82c877a9c702f8379d1e029d1ac023e1a7151e8eb"
+        },
+        {
+          "path": "large-files/13_kouboshipin/苏轼与王弗_插画口播.mp4.parts/part-004.bin",
+          "size": 900000,
+          "sha256": "b10da481787179787eaeabedc3c7432c34799d6e5f4b316ec403f0010c19408f"
+        },
+        {
+          "path": "large-files/13_kouboshipin/苏轼与王弗_插画口播.mp4.parts/part-005.bin",
+          "size": 900000,
+          "sha256": "03f6f7edd677fe8af5625025ca766cdaf244c8e389f2c38ae6d8892886adaa7e"
+        },
+        {
+          "path": "large-files/13_kouboshipin/苏轼与王弗_插画口播.mp4.parts/part-006.bin",
+          "size": 900000,
+          "sha256": "bfc9ed6397d83e29ad393113987c1b2ae1720f35e27512d8c1875633f0d2a49e"
+        },
+        {
+          "path": "large-files/13_kouboshipin/苏轼与王弗_插画口播.mp4.parts/part-007.bin",
+          "size": 900000,
+          "sha256": "f34b3742ee2f5f28f014d3db57a80c572c0dafb72ff81e125f625a3d8f0ddf61"
+        },
+        {
+          "path": "large-files/13_kouboshipin/苏轼与王弗_插画口播.mp4.parts/part-008.bin",
+          "size": 900000,
+          "sha256": "6351360a663d1b14e818b9603e438b03caf7981f66411136656b2d6790116e63"
+        },
+        {
+          "path": "large-files/13_kouboshipin/苏轼与王弗_插画口播.mp4.parts/part-009.bin",
+          "size": 900000,
+          "sha256": "5f5164bc0e605457e250a70e2601b56748bc3a338e701f5d5486c6de69606604"
+        },
+        {
+          "path": "large-files/13_kouboshipin/苏轼与王弗_插画口播.mp4.parts/part-010.bin",
+          "size": 314146,
+          "sha256": "a1bbaa9fe519a0f8a2e27c3b4ecbb93a0fb5784d163c65c4eea7286ba724af7f"
+        }
+      ]
+    },
+    {
+      "target": "13_kouboshipin/audio/narration.wav",
+      "size": 14217414,
+      "sha256": "3638bb4a77c956c4f7ec96284c42ff7fdedaed14705b168696847f69c3a9494e",
+      "parts": [
+        {
+          "path": "large-files/13_kouboshipin/audio/narration.wav.parts/part-000.bin",
+          "size": 900000,
+          "sha256": "0f9063c3059d039dad6169354190ad1ee6739be56ccbf462489dddba5ab2824e"
+        },
+        {
+          "path": "large-files/13_kouboshipin/audio/narration.wav.parts/part-001.bin",
+          "size": 900000,
+          "sha256": "2b0d261e4fbfa74da8f5ada59b7cc8e12d1439bf2fd27c15d83a6a3ffa051e62"
+        },
+        {
+          "path": "large-files/13_kouboshipin/audio/narration.wav.parts/part-002.bin",
+          "size": 900000,
+          "sha256": "d592e8d3a58ee5c1b327571da01c8f5d97a989eb5d30300f7203575f56565d99"
+        },
+        {
+          "path": "large-files/13_kouboshipin/audio/narration.wav.parts/part-003.bin",
+          "size": 900000,
+          "sha256": "82f42a15c470ce5bbd2da4e7f9a8ffd33e0196892d3cb92c04fca53b0aae72dd"
+        },
+        {
+          "path": "large-files/13_kouboshipin/audio/narration.wav.parts/part-004.bin",
+          "size": 900000,
+          "sha256": "3626a2b6a76e2e98efce6efaba43dfbdc23b890f0da85f3d708cfd8b2a1d3534"
+        },
+        {
+          "path": "large-files/13_kouboshipin/audio/narration.wav.parts/part-005.bin",
+          "size": 900000,
+          "sha256": "a9603c6f414172ee81c5d4c86d0294028104b69ddaed0ea2b958e0adb2ca88d1"
+        },
+        {
+          "path": "large-files/13_kouboshipin/audio/narration.wav.parts/part-006.bin",
+          "size": 900000,
+          "sha256": "aa09e7757edfbdd93434ac749d29a5cf16933bdc862f9b9b99252d2f07ffb895"
+        },
+        {
+          "path": "large-files/13_kouboshipin/audio/narration.wav.parts/part-007.bin",
+          "size": 900000,
+          "sha256": "b4104aaa4218fab57b671e844898a5b6ef9d094bd3678603341d9ce20bee987e"
+        },
+        {
+          "path": "large-files/13_kouboshipin/audio/narration.wav.parts/part-008.bin",
+          "size": 900000,
+          "sha256": "1ddcbdf267230218e915fe77c3dca2245fa524f0fb747967c363ea82c7cb2bc5"
+        },
+        {
+          "path": "large-files/13_kouboshipin/audio/narration.wav.parts/part-009.bin",
+          "size": 900000,
+          "sha256": "373d5231cbb43a03ff02f82cdf013ec358ef447e0d5e2744e60d8ce1ec1a6208"
+        },
+        {
+          "path": "large-files/13_kouboshipin/audio/narration.wav.parts/part-010.bin",
+          "size": 900000,
+          "sha256": "7034b87aad5155d00ec879e141a184ab2fac1a15bd6c74bcbd0640e6414e96bd"
+        },
+        {
+          "path": "large-files/13_kouboshipin/audio/narration.wav.parts/part-011.bin",
+          "size": 900000,
+          "sha256": "297169615c44969376e3360d4d0a2eb0cad1384f82e41c8f4297292579926794"
+        },
+        {
+          "path": "large-files/13_kouboshipin/audio/narration.wav.parts/part-012.bin",
+          "size": 900000,
+          "sha256": "025621269f43ae1814eed597d723d73b532afdd80a68d505b39db0a617268778"
+        },
+        {
+          "path": "large-files/13_kouboshipin/audio/narration.wav.parts/part-013.bin",
+          "size": 900000,
+          "sha256": "dabc1434573865817f526792a4f3eb7f498ab5736cb38d2c73573b4f2e94a790"
+        },
+        {
+          "path": "large-files/13_kouboshipin/audio/narration.wav.parts/part-014.bin",
+          "size": 900000,
+          "sha256": "fc9223c78e5bfa2979e17bf139e4d61a4c22cba1336e52772eccecca2dbe0719"
+        },
+        {
+          "path": "large-files/13_kouboshipin/audio/narration.wav.parts/part-015.bin",
+          "size": 717414,
+          "sha256": "dad25ca4a43b5553fb999f124af16c7948477bf126eedd83d936b734ceffbd09"
+        }
+      ]
+    },
+    {
+      "target": "13_kouboshipin/assets/simkai.ttf",
+      "size": 11779732,
+      "sha256": "95b3e69321f4e55f6ecf36b29d1e31a0c1205acfde0117df6472a17494c3cbd2",
+      "parts": [
+        {
+          "path": "large-files/13_kouboshipin/assets/simkai.ttf.parts/part-000.bin",
+          "size": 900000,
+          "sha256": "ade8fecec8ec940980cf9d411f252ba141a91b8ab6653a3f61552ff3744a8bdf"
+        },
+        {
+          "path": "large-files/13_kouboshipin/assets/simkai.ttf.parts/part-001.bin",
+          "size": 900000,
+          "sha256": "0d0cc448ed48539740aae3ceb9c24fdce000b4ff0c617bc07d3305fdad55a5bb"
+        },
+        {
+          "path": "large-files/13_kouboshipin/assets/simkai.ttf.parts/part-002.bin",
+          "size": 900000,
+          "sha256": "d27508ecec789a8f38e323d6fb0db6216afac449c8087f0279d085841cba4b22"
+        },
+        {
+          "path": "large-files/13_kouboshipin/assets/simkai.ttf.parts/part-003.bin",
+          "size": 900000,
+          "sha256": "7be8d173c17985c4f3e55c0eaf1de425275d173a63f46aa036fde133dab5e98f"
+        },
+        {
+          "path": "large-files/13_kouboshipin/assets/simkai.ttf.parts/part-004.bin",
+          "size": 900000,
+          "sha256": "0c1e7f53b7ef04f734fc2dab85594c67e649fd35b704cebe4240c344f70f4180"
+        },
+        {
+          "path": "large-files/13_kouboshipin/assets/simkai.ttf.parts/part-005.bin",
+          "size": 900000,
+          "sha256": "b4063e59a4ed278e38c403b2cce1a5f336087af700462df8d08846ea91d9bff6"
+        },
+        {
+          "path": "large-files/13_kouboshipin/assets/simkai.ttf.parts/part-006.bin",
+          "size": 900000,
+          "sha256": "fc1b03662768441aeec9040020eca9d0999a3acee9718439bc909af72c755a11"
+        },
+        {
+          "path": "large-files/13_kouboshipin/assets/simkai.ttf.parts/part-007.bin",
+          "size": 900000,
+          "sha256": "34db6e6cc64974116dbe46ef6e78f5bc7ed168cb1d4348761313126b3bd931a0"
+        },
+        {
+          "path": "large-files/13_kouboshipin/assets/simkai.ttf.parts/part-008.bin",
+          "size": 900000,
+          "sha256": "fdc9f5a3248eb4bfc89d1097a0b6ed79052343fbf7c9702b20e0b26470b43288"
+        },
+        {
+          "path": "large-files/13_kouboshipin/assets/simkai.ttf.parts/part-009.bin",
+          "size": 900000,
+          "sha256": "fe575a22939756419a297ef1e7e8958c8e7444953f052c5c1a524575a95a6548"
+        },
+        {
+          "path": "large-files/13_kouboshipin/assets/simkai.ttf.parts/part-010.bin",
+          "size": 900000,
+          "sha256": "e4db2b69114682591e296dc4b0a2c14362d4d9f655d155105d6c69e47ea3d743"
+        },
+        {
+          "path": "large-files/13_kouboshipin/assets/simkai.ttf.parts/part-011.bin",
+          "size": 900000,
+          "sha256": "19710cf7396bdc2dab645a33b301df2d35ec4c45c830077077b3e2432862b975"
+        },
+        {
+          "path": "large-files/13_kouboshipin/assets/simkai.ttf.parts/part-012.bin",
+          "size": 900000,
+          "sha256": "f444e76ea75c6ad990d19995bd0320e4c97aec06a0e51a19fda18d407f7a4b06"
+        },
+        {
+          "path": "large-files/13_kouboshipin/assets/simkai.ttf.parts/part-013.bin",
+          "size": 79732,
+          "sha256": "a43ce42cceffaf2addedbeb774bc92bf5436ad3ed52b82e9606bb933ea268d93"
+        }
+      ]
+    },
+    {
       "target": "21苏东坡与东坡肉：一块猪肉的千年传奇.mp4",
       "size": 45173246,
       "sha256": "5fed8b7c629256f6b43bac42a97e32f0376c667a724e3f42138f1bfc7d24916e",
