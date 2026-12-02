@@ -85,6 +85,16 @@ TARGETS = [
     Path("13_kouboshipin/audio/narration.wav"),
     Path("13_kouboshipin/assets/simkai.ttf"),
     Path("21苏东坡与东坡肉：一块猪肉的千年传奇.mp4"),
+    Path("100苏轼与王闰之：廿五载风雨相伴.mp4"),
+    Path("101苏轼：一肚皮不合时宜，唯朝云识我.mp4"),
+    Path("102两大文坛巨匠：苏轼与欧阳修.mp4"),
+    Path("103初见星光：苏轼与梅尧臣.mp4"),
+    Path("104苏轼与曾巩：三十载君子之交.mp4"),
+    Path("104苏轼与王安石：政敌与知己.mp4"),
+    Path("105苏轼与佛印：跨越世俗的友谊.mp4"),
+    Path("106苏轼与四学士：不一样的知己.mp4"),
+    Path("107天才之战：苏轼与王安石.mp4"),
+    Path("108乌台诗案：险些将苏轼推向死刑的审判.mp4"),
 ]
 
 
